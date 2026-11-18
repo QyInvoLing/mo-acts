@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#06050d" />
+    <title>心灵终结 任务数据</title>
+  </head>
+  <body>
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <div class="crt" aria-hidden="true"></div>
+    <canvas id="wipe" aria-hidden="true"></canvas>
+
+    <div class="app">
+      <header class="hero">
+        <h1 class="logo">
+          <span class="glitch" data-text="心灵终结">心灵终结</span>
+        </h1>
+        <nav id="acts" class="levels" aria-label="幕"></nav>
+      </header>
+
+      <div id="ticker" class="ticker" aria-hidden="true"></div>
+
+      <section class="board">
+        <nav id="factions" class="factions" aria-label="阵营"></nav>
+        <div id="lede" class="lede"></div>
+      </section>
+
+      <main id="grid" class="grid"></main>
+    </div>
+
+    <dialog id="detail"></dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
